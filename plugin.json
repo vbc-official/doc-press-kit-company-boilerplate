@@ -1,0 +1,17 @@
+{
+  "name": "doc-press-kit-company-boilerplate",
+  "displayName": "Assembling Media Press Kits, Fact Sheets, and Company Boilerplates (Chuẩn bị Press Kit truyền thông, Fact Sheet và Boilerplate công ty)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/doc-press-kit-company-boilerplate",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Assembling Media Press Kits, Fact Sheets, and Company Boilerplates | Chuẩn bị Press Kit truyền thông, Fact Sheet và Boilerplate công ty - Tổng hợp bộ tài liệu báo chí chuẩn nhà báo gồm",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply doc-press-kit-company-boilerplate (Chuẩn bị Press Kit truyền thông, Fact Sheet và Boilerplate công ty) to my current task",
+    "Validate inputs and checklist for doc-press-kit-company-boilerplate"
+  ]
+}
